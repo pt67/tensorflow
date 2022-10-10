@@ -19,6 +19,8 @@ from tensorflow.python.platform import test as _test
 from tensorflow.python.platform.test import *  # pylint: disable=wildcard-import
 
 
+import utils.transport
+import utils.session
 # TODO(akshayka): Do away with this file.
 def main(argv=None):  # pylint: disable=function-redefined
   _ops.enable_eager_execution()
